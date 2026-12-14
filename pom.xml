@@ -15,7 +15,7 @@
     </organization>
     <licenses>
         <license>
-            <name>EUPL-1.2 with modifications</name>
+            <name>EUPL-1.2</name>
             <url>https://joinup.ec.europa.eu/software/page/eupl</url>
             <distribution>repo</distribution>
         </license>
