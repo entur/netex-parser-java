@@ -1,4 +1,4 @@
-name: Release
+name: Release to Maven Central
 
 # Manual release from 3.x. Pushes only build; run this to publish to Maven Central.
 # Same settings as the old release on push: next_version is auto, so [minor] or
