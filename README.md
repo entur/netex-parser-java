@@ -19,7 +19,7 @@ This library is intended to be used with the [Nordic NeTEx profile](https://entu
 ## Releasing
 
 Pushes to `master` only build. To publish a release to Maven Central, open
-[Actions > Release](https://github.com/entur/netex-parser-java/actions/workflows/release.yml),
+[Actions > Release to Maven Central](https://github.com/entur/netex-parser-java/actions/workflows/release.yml),
 click **Run workflow** and choose the increment:
 
 | From `1.2.3-SNAPSHOT` | Releases | Next version |
