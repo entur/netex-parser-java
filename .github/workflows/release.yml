@@ -1,0 +1,22 @@
+name: Release
+
+# Manual release from 3.x. Pushes only build; run this to publish to Maven Central.
+# Same settings as the old release on push: next_version is auto, so [minor] or
+# [major] in the last commit message selects the increment, else patch.
+on:
+  workflow_dispatch:
+
+jobs:
+  publish-release:
+    if: github.ref == 'refs/heads/3.x'
+    name: Publish release to maven central
+    permissions:
+      contents: write # push the version commit
+      issues: write
+    uses: entur/gha-maven-central/.github/workflows/maven-publish.yml@v1.3.1
+    secrets: inherit
+    with:
+      push_to_repo: true
+      snapshot: false
+      # Build the branch tip, not the commit the run was started on.
+      git_ref: ${{ github.ref_name }}
