@@ -13,7 +13,7 @@ jobs:
     permissions:
       contents: write # push the version commit
       issues: write
-    uses: entur/gha-maven-central/.github/workflows/maven-publish.yml@v1.3.1
+    uses: entur/gha-maven-central/.github/workflows/maven-publish.yml@v1
     secrets: inherit
     with:
       push_to_repo: true
